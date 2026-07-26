@@ -1,0 +1,27 @@
+<resources>
+    <!-- "Any" is the first entry so an untouched spinner means "no filter" -->
+    <string-array name="boro_options">
+        <item>Any borough</item>
+        <item>Manhattan</item>
+        <item>Brooklyn</item>
+        <item>Queens</item>
+        <item>Bronx</item>
+        <item>Staten Island</item>
+    </string-array>
+
+    <!-- the borough report always queries one real borough, so no "Any" entry -->
+    <string-array name="boro_report_options">
+        <item>Manhattan</item>
+        <item>Brooklyn</item>
+        <item>Queens</item>
+        <item>Bronx</item>
+        <item>Staten Island</item>
+    </string-array>
+
+    <string-array name="grade_options">
+        <item>Any grade</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+    </string-array>
+</resources>

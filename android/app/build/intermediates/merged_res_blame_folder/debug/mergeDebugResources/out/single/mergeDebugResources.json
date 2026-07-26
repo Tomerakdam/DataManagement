@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_activity_stats.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\activity_stats.xml"
+    },
+    {
+        "merged": "com.nycfood.explorer.app-debug-34:/layout_item_report_header.xml.flat",
+        "source": "com.nycfood.explorer.app-main-36:/layout/item_report_header.xml"
+    },
+    {
+        "merged": "com.nycfood.explorer.app-debug-34:/layout_item_report_row.xml.flat",
+        "source": "com.nycfood.explorer.app-main-36:/layout/item_report_row.xml"
+    },
+    {
+        "merged": "com.nycfood.explorer.app-debug-34:/layout_activity_home.xml.flat",
+        "source": "com.nycfood.explorer.app-main-36:/layout/activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_activity_map.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\activity_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.nycfood.explorer.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.nycfood.explorer.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\drawable_bg_home.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\drawable\\bg_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_item_inspection_page.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\item_inspection_page.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\drawable_bg_circle.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\drawable\\bg_circle.xml"
+    },
+    {
+        "merged": "com.nycfood.explorer.app-debug-34:/layout_activity_reports.xml.flat",
+        "source": "com.nycfood.explorer.app-main-36:/layout/activity_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_activity_restaurant.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\activity_restaurant.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_item_two_lines.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\item_two_lines.xml"
+    },
+    {
+        "merged": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-debug-34:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\ED The Heyna\\.gradle\\daemon\\8.7\\com.nycfood.explorer.app-main-36:\\layout\\activity_home.xml"
+    }
+]

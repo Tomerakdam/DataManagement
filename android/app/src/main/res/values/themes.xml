@@ -1,0 +1,11 @@
+<resources>
+    <!-- White + green design: white surfaces, green primary (buttons, accents) -->
+    <style name="Theme.NycFood" parent="Theme.Material3.Light">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+    </style>
+</resources>

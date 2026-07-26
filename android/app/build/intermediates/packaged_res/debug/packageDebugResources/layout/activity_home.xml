@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_home"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🥗"
+        android:textSize="56sp"
+        android:paddingBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Healthy Dining"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:textColor="#1B5E20"
+        android:gravity="center" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NYC restaurant inspections at your fingertips"
+        android:textSize="16sp"
+        android:textColor="#4E6E52"
+        android:gravity="center"
+        android:paddingTop="8dp" />
+
+    <!-- wrap_content container sized by the widest button;
+         match_parent children keep both buttons the same width -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="32dp">
+
+        <Button
+            android:id="@+id/findButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingLeft="32dp"
+            android:paddingRight="32dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="Find a Restaurant"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/mapButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="Map"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/boroughReportButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="Worst in Borough"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/cuisineReportButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="Grades by Cuisine"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/qualityReportButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="Data Quality"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Helping you make healthier and safer food choices —\nexplore official NYC health inspection results, grades and\noutdoor dining options before you pick where to eat."
+        android:textSize="12sp"
+        android:textColor="#6B8E6E"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+</LinearLayout>

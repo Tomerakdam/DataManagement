@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- white backdrop -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- soft green decorative circles, like plates on a table -->
+    <item
+        android:top="-120dp"
+        android:right="-140dp">
+        <shape android:shape="oval">
+            <size android:width="320dp" android:height="320dp" />
+            <solid android:color="#2E2E7D32" />
+        </shape>
+    </item>
+
+    <item
+        android:bottom="-100dp"
+        android:left="-120dp">
+        <shape android:shape="oval">
+            <size android:width="280dp" android:height="280dp" />
+            <solid android:color="#242E7D32" />
+        </shape>
+    </item>
+
+    <item
+        android:top="180dp"
+        android:left="-60dp">
+        <shape android:shape="oval">
+            <size android:width="140dp" android:height="140dp" />
+            <solid android:color="#1A2E7D32" />
+        </shape>
+    </item>
+</layer-list>

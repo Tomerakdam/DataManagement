@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="NYC Food Explorer"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.NycFood">
+
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".MainActivity"
+            android:label="Find a Restaurant"
+            android:parentActivityName=".HomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".RestaurantActivity"
+            android:label="Restaurant"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MapActivity"
+            android:label="NYC Restaurant Map"
+            android:parentActivityName=".HomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ReportsActivity"
+            android:label="Report"
+            android:parentActivityName=".HomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".StatsActivity"
+            android:label="City Stats"
+            android:parentActivityName=".MainActivity"
+            android:exported="false" />
+    </application>
+</manifest>

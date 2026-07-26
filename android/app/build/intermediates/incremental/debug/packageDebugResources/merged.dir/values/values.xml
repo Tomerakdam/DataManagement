@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="boro_options">
+        <item>Any borough</item>
+        <item>Manhattan</item>
+        <item>Brooklyn</item>
+        <item>Queens</item>
+        <item>Bronx</item>
+        <item>Staten Island</item>
+    </string-array>
+    <string-array name="boro_report_options">
+        <item>Manhattan</item>
+        <item>Brooklyn</item>
+        <item>Queens</item>
+        <item>Bronx</item>
+        <item>Staten Island</item>
+    </string-array>
+    <string-array name="grade_options">
+        <item>Any grade</item>
+        <item>A</item>
+        <item>B</item>
+        <item>C</item>
+    </string-array>
+    <style name="Theme.NycFood" parent="Theme.Material3.Light">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+    </style>
+</resources>
